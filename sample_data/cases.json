@@ -1,0 +1,586 @@
+{
+  "normal": {
+    "name": "地板清洁剂首批零售包装核对",
+    "query": "用量 500ml",
+    "ticket": {
+      "sku": "WH-503X",
+      "market": "译港",
+      "category": "地板清洁剂",
+      "sales_day": "2026-11-30",
+      "decide_at": "2026-11-29T13:10+08:00",
+      "languages": [
+        "zh-CN"
+      ],
+      "volume": "0.500",
+      "volume_unit": "L",
+      "claims": [
+        "无须冲洗"
+      ],
+      "panels": [
+        "正面",
+        "背面"
+      ],
+      "channels": [
+        "零售"
+      ]
+    },
+    "notices": [
+      {
+        "number": "YH-G2",
+        "edition": "2026B",
+        "published_at": "2026-05-22T08:00+08:00",
+        "effective_from": "2026-07-01",
+        "effective_until": null,
+        "market": "译港",
+        "clauses": [
+          {
+            "section": "2.4",
+            "title": "零售包装的容积标注",
+            "text": "包装正面写明实际装量。５００ｍＬ、１Ｌ等规格分开印刷。",
+            "themes": [
+              "净含量",
+              "容量"
+            ],
+            "products": [
+              "地板清洁剂"
+            ],
+            "languages": [
+              "zh-CN"
+            ]
+          },
+          {
+            "section": "2.7",
+            "title": "稀释和冲洗说明的位置",
+            "text": "无须冲洗与稀释倍数在同一面并列书写，容量不得和稀释比例合并。",
+            "themes": [
+              "用量",
+              "稀释"
+            ],
+            "products": [
+              "地板清洁剂"
+            ],
+            "languages": [
+              "zh-CN"
+            ]
+          },
+          {
+            "section": "4.1",
+            "title": "展示面与装量对照",
+            "text": "正面净含量和背面使用用量需逐张核对。试用装小容积适用排版例外。",
+            "themes": [
+              "用量",
+              "净含量"
+            ],
+            "products": [
+              "地板清洁剂"
+            ],
+            "languages": [
+              "zh-CN"
+            ],
+            "exception_rules": [
+              {
+                "id": "TRIAL-250",
+                "level": 1,
+                "less_than_ml": 250,
+                "channels": [
+                  "试用"
+                ],
+                "only_panels": [
+                  "正面",
+                  "背面"
+                ]
+              }
+            ]
+          },
+          {
+            "section": "5.4",
+            "title": "线上销售页文字核验",
+            "text": "容量和适用材质须出现在独立参数表。",
+            "themes": [
+              "销售页"
+            ],
+            "products": [
+              "地板清洁剂"
+            ],
+            "languages": [
+              "en"
+            ]
+          }
+        ]
+      },
+      {
+        "number": "YH-G2",
+        "edition": "2027A",
+        "published_at": "2026-12-01T08:00+08:00",
+        "effective_from": "2026-11-30",
+        "effective_until": null,
+        "market": "译港",
+        "clauses": [
+          {
+            "section": "2.4",
+            "title": "新版容量条目",
+            "text": "新版销售命令。",
+            "themes": [
+              "容量"
+            ],
+            "products": [
+              "地板清洁剂"
+            ],
+            "languages": [
+              "zh-CN"
+            ]
+          }
+        ]
+      },
+      {
+        "number": "YH-SP",
+        "edition": "2026A",
+        "published_at": "2026-01-05T08:00+08:00",
+        "effective_from": "2026-01-01",
+        "effective_until": null,
+        "market": "译港",
+        "clauses": [
+          {
+            "section": "1.3",
+            "title": "香型变体的配色标记",
+            "text": "包装不得以浅灰区分香型。",
+            "themes": [
+              "香型"
+            ],
+            "products": [
+              "地板清洁剂"
+            ],
+            "languages": [
+              "zh-CN"
+            ],
+            "required_claim": "香氛"
+          }
+        ]
+      },
+      {
+        "number": "QT-M6",
+        "edition": "2026A",
+        "published_at": "2026-09-06T08:00+08:00",
+        "effective_from": "2026-07-01",
+        "effective_until": null,
+        "market": "青坛",
+        "clauses": [
+          {
+            "section": "3.2",
+            "title": "外地装量单位",
+            "text": "规定采用当地单位。",
+            "themes": [
+              "用量"
+            ],
+            "products": [
+              "地板清洁剂"
+            ],
+            "languages": [
+              "zh-CN"
+            ]
+          }
+        ]
+      }
+    ],
+    "thesaurus": {
+      "用量": [
+        "稀释",
+        "净含量",
+        "容量"
+      ]
+    },
+    "review_grades": {
+      "YH-G2/2026B/2.4": 3,
+      "YH-G2/2026B/2.7": 2,
+      "YH-G2/2026B/4.1": 1
+    }
+  },
+  "edge": {
+    "name": "一百五十毫升试用包装",
+    "query": "用量 500ml",
+    "ticket": {
+      "sku": "WH-503X",
+      "market": "译港",
+      "category": "地板清洁剂",
+      "sales_day": "2026-11-30",
+      "decide_at": "2026-11-29T13:10+08:00",
+      "languages": [
+        "zh-CN"
+      ],
+      "volume": "150",
+      "volume_unit": "mL",
+      "claims": [
+        "无须冲洗"
+      ],
+      "panels": [
+        "正面",
+        "背面"
+      ],
+      "channels": [
+        "试用"
+      ]
+    },
+    "notices": [
+      {
+        "number": "YH-G2",
+        "edition": "2026B",
+        "published_at": "2026-05-22T08:00+08:00",
+        "effective_from": "2026-07-01",
+        "effective_until": null,
+        "market": "译港",
+        "clauses": [
+          {
+            "section": "2.4",
+            "title": "零售包装的容积标注",
+            "text": "包装正面写明实际装量。５００ｍＬ、１Ｌ等规格分开印刷。",
+            "themes": [
+              "净含量",
+              "容量"
+            ],
+            "products": [
+              "地板清洁剂"
+            ],
+            "languages": [
+              "zh-CN"
+            ]
+          },
+          {
+            "section": "2.7",
+            "title": "稀释和冲洗说明的位置",
+            "text": "无须冲洗与稀释倍数在同一面并列书写，容量不得和稀释比例合并。",
+            "themes": [
+              "用量",
+              "稀释"
+            ],
+            "products": [
+              "地板清洁剂"
+            ],
+            "languages": [
+              "zh-CN"
+            ]
+          },
+          {
+            "section": "4.1",
+            "title": "展示面与装量对照",
+            "text": "正面净含量和背面使用用量需逐张核对。试用装小容积适用排版例外。",
+            "themes": [
+              "用量",
+              "净含量"
+            ],
+            "products": [
+              "地板清洁剂"
+            ],
+            "languages": [
+              "zh-CN"
+            ],
+            "exception_rules": [
+              {
+                "id": "TRIAL-250",
+                "level": 1,
+                "less_than_ml": 250,
+                "channels": [
+                  "试用"
+                ],
+                "only_panels": [
+                  "正面",
+                  "背面"
+                ]
+              }
+            ]
+          },
+          {
+            "section": "5.4",
+            "title": "线上销售页文字核验",
+            "text": "容量和适用材质须出现在独立参数表。",
+            "themes": [
+              "销售页"
+            ],
+            "products": [
+              "地板清洁剂"
+            ],
+            "languages": [
+              "en"
+            ]
+          }
+        ]
+      },
+      {
+        "number": "YH-G2",
+        "edition": "2027A",
+        "published_at": "2026-12-01T08:00+08:00",
+        "effective_from": "2026-11-30",
+        "effective_until": null,
+        "market": "译港",
+        "clauses": [
+          {
+            "section": "2.4",
+            "title": "新版容量条目",
+            "text": "新版销售命令。",
+            "themes": [
+              "容量"
+            ],
+            "products": [
+              "地板清洁剂"
+            ],
+            "languages": [
+              "zh-CN"
+            ]
+          }
+        ]
+      },
+      {
+        "number": "YH-SP",
+        "edition": "2026A",
+        "published_at": "2026-01-05T08:00+08:00",
+        "effective_from": "2026-01-01",
+        "effective_until": null,
+        "market": "译港",
+        "clauses": [
+          {
+            "section": "1.3",
+            "title": "香型变体的配色标记",
+            "text": "包装不得以浅灰区分香型。",
+            "themes": [
+              "香型"
+            ],
+            "products": [
+              "地板清洁剂"
+            ],
+            "languages": [
+              "zh-CN"
+            ],
+            "required_claim": "香氛"
+          }
+        ]
+      },
+      {
+        "number": "QT-M6",
+        "edition": "2026A",
+        "published_at": "2026-09-06T08:00+08:00",
+        "effective_from": "2026-07-01",
+        "effective_until": null,
+        "market": "青坛",
+        "clauses": [
+          {
+            "section": "3.2",
+            "title": "外地装量单位",
+            "text": "规定采用当地单位。",
+            "themes": [
+              "用量"
+            ],
+            "products": [
+              "地板清洁剂"
+            ],
+            "languages": [
+              "zh-CN"
+            ]
+          }
+        ]
+      }
+    ],
+    "thesaurus": {
+      "用量": [
+        "稀释",
+        "净含量",
+        "容量"
+      ]
+    },
+    "review_grades": {
+      "YH-G2/2026B/2.4": 3,
+      "YH-G2/2026B/2.7": 2,
+      "YH-G2/2026B/4.1": 1
+    }
+  },
+  "empty": {
+    "name": "尚无已发布条目的新销售区域",
+    "query": "用量 500ml",
+    "ticket": {
+      "sku": "WH-503X",
+      "market": "新洲",
+      "category": "地板清洁剂",
+      "sales_day": "2026-11-30",
+      "decide_at": "2026-11-29T13:10+08:00",
+      "languages": [
+        "zh-CN"
+      ],
+      "volume": "150",
+      "volume_unit": "mL",
+      "claims": [
+        "无须冲洗"
+      ],
+      "panels": [
+        "正面",
+        "背面"
+      ],
+      "channels": [
+        "试用"
+      ]
+    },
+    "notices": [
+      {
+        "number": "YH-G2",
+        "edition": "2026B",
+        "published_at": "2026-05-22T08:00+08:00",
+        "effective_from": "2026-07-01",
+        "effective_until": null,
+        "market": "译港",
+        "clauses": [
+          {
+            "section": "2.4",
+            "title": "零售包装的容积标注",
+            "text": "包装正面写明实际装量。５００ｍＬ、１Ｌ等规格分开印刷。",
+            "themes": [
+              "净含量",
+              "容量"
+            ],
+            "products": [
+              "地板清洁剂"
+            ],
+            "languages": [
+              "zh-CN"
+            ]
+          },
+          {
+            "section": "2.7",
+            "title": "稀释和冲洗说明的位置",
+            "text": "无须冲洗与稀释倍数在同一面并列书写，容量不得和稀释比例合并。",
+            "themes": [
+              "用量",
+              "稀释"
+            ],
+            "products": [
+              "地板清洁剂"
+            ],
+            "languages": [
+              "zh-CN"
+            ]
+          },
+          {
+            "section": "4.1",
+            "title": "展示面与装量对照",
+            "text": "正面净含量和背面使用用量需逐张核对。试用装小容积适用排版例外。",
+            "themes": [
+              "用量",
+              "净含量"
+            ],
+            "products": [
+              "地板清洁剂"
+            ],
+            "languages": [
+              "zh-CN"
+            ],
+            "exception_rules": [
+              {
+                "id": "TRIAL-250",
+                "level": 1,
+                "less_than_ml": 250,
+                "channels": [
+                  "试用"
+                ],
+                "only_panels": [
+                  "正面",
+                  "背面"
+                ]
+              }
+            ]
+          },
+          {
+            "section": "5.4",
+            "title": "线上销售页文字核验",
+            "text": "容量和适用材质须出现在独立参数表。",
+            "themes": [
+              "销售页"
+            ],
+            "products": [
+              "地板清洁剂"
+            ],
+            "languages": [
+              "en"
+            ]
+          }
+        ]
+      },
+      {
+        "number": "YH-G2",
+        "edition": "2027A",
+        "published_at": "2026-12-01T08:00+08:00",
+        "effective_from": "2026-11-30",
+        "effective_until": null,
+        "market": "译港",
+        "clauses": [
+          {
+            "section": "2.4",
+            "title": "新版容量条目",
+            "text": "新版销售命令。",
+            "themes": [
+              "容量"
+            ],
+            "products": [
+              "地板清洁剂"
+            ],
+            "languages": [
+              "zh-CN"
+            ]
+          }
+        ]
+      },
+      {
+        "number": "YH-SP",
+        "edition": "2026A",
+        "published_at": "2026-01-05T08:00+08:00",
+        "effective_from": "2026-01-01",
+        "effective_until": null,
+        "market": "译港",
+        "clauses": [
+          {
+            "section": "1.3",
+            "title": "香型变体的配色标记",
+            "text": "包装不得以浅灰区分香型。",
+            "themes": [
+              "香型"
+            ],
+            "products": [
+              "地板清洁剂"
+            ],
+            "languages": [
+              "zh-CN"
+            ],
+            "required_claim": "香氛"
+          }
+        ]
+      },
+      {
+        "number": "QT-M6",
+        "edition": "2026A",
+        "published_at": "2026-09-06T08:00+08:00",
+        "effective_from": "2026-07-01",
+        "effective_until": null,
+        "market": "青坛",
+        "clauses": [
+          {
+            "section": "3.2",
+            "title": "外地装量单位",
+            "text": "规定采用当地单位。",
+            "themes": [
+              "用量"
+            ],
+            "products": [
+              "地板清洁剂"
+            ],
+            "languages": [
+              "zh-CN"
+            ]
+          }
+        ]
+      }
+    ],
+    "thesaurus": {
+      "用量": [
+        "稀释",
+        "净含量",
+        "容量"
+      ]
+    },
+    "review_grades": {}
+  }
+}
